@@ -1,5 +1,4 @@
 aiogram==3.31.0
 APScheduler==3.11.3
-Pillow==12.3.0
-imageio-ffmpeg==0.6.0
+holidays>=0.60,<1
 tzdata==2026.3
